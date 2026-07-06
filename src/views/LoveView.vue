@@ -20,7 +20,7 @@ const letterSignature = ref('( *´˘`)(*´∇`*  )')
 let timerId: ReturnType<typeof setInterval>
 function updateDays() {
   const now = new Date()
-  daysTogether.value = Math.floor((now.getTime() - startDate.getTime()) / (1000 * 60 * 60 * 24))
+  daysTogether.value = Math.floor((now.getTime() - startDate.getTime()) / (1000 * 60 * 60 * 24)) + 1
 }
 onMounted(() => {
   updateDays()
