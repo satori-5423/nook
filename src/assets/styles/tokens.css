@@ -1,0 +1,91 @@
+:root {
+  color-scheme: light;
+
+  --bg: #fbf7f4;
+  --bg-soft: #f6eef7;
+  --surface: rgba(255, 251, 248, 0.72);
+  --surface-solid: #fffaf7;
+  --surface-muted: rgba(245, 238, 248, 0.7);
+  --header-bg: rgba(251, 247, 244, 0.74);
+
+  --text: #4c4058;
+  --text-soft: #6f5f7d;
+  --heading: #5a4767;
+
+  --accent: #a58bd2;
+  --accent-strong: #8264b3;
+  --rose: #e3a7bc;
+  --sage: #9dbfa4;
+
+  --border: rgba(130, 100, 179, 0.16);
+  --border-strong: rgba(130, 100, 179, 0.28);
+  --tag-bg: rgba(255, 255, 255, 0.62);
+  --tag-border: rgba(130, 100, 179, 0.12);
+
+  --shadow: 0 22px 60px rgba(112, 86, 140, 0.14);
+  --shadow-soft: 0 10px 30px rgba(112, 86, 140, 0.08);
+
+  --glow-1: rgba(202, 180, 238, 0.48);
+  --glow-2: rgba(247, 192, 211, 0.42);
+  --glow-3: rgba(175, 208, 184, 0.3);
+
+  --hero-veil-1: rgba(251, 247, 244, 0.78);
+  --hero-veil-2: rgba(251, 247, 244, 0.24);
+  --hero-veil-3: rgba(251, 247, 244, 0.98);
+  --hero-card: rgba(255, 251, 248, 0.8);
+  --hero-card-border: rgba(255, 255, 255, 0.52);
+
+  --font-sans:
+    'Quicksand', 'Zen Maru Gothic', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui,
+    sans-serif;
+  --font-display:
+    'Zen Maru Gothic', 'Quicksand', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui,
+    sans-serif;
+
+  --container: 1080px;
+  --header-height: 72px;
+  --radius-xl: 36px;
+  --radius-lg: 26px;
+  --radius-md: 18px;
+  --radius-pill: 999px;
+
+  --ease-soft: cubic-bezier(0.22, 0.8, 0.3, 1);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #1c1725;
+  --bg-soft: #241d30;
+  --surface: rgba(45, 36, 60, 0.68);
+  --surface-solid: #2a2237;
+  --surface-muted: rgba(57, 45, 76, 0.6);
+  --header-bg: rgba(28, 23, 37, 0.78);
+
+  --text: #eee7f6;
+  --text-soft: #c3b4d3;
+  --heading: #f6effc;
+
+  --accent: #c3a6ee;
+  --accent-strong: #dcc7ff;
+  --rose: #eab6c9;
+  --sage: #a9c9b0;
+
+  --border: rgba(220, 200, 255, 0.14);
+  --border-strong: rgba(220, 200, 255, 0.26);
+  --tag-bg: rgba(255, 255, 255, 0.06);
+  --tag-border: rgba(220, 200, 255, 0.12);
+
+  --shadow: 0 22px 60px rgba(0, 0, 0, 0.38);
+  --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.24);
+
+  --glow-1: rgba(140, 105, 200, 0.3);
+  --glow-2: rgba(200, 120, 155, 0.2);
+  --glow-3: rgba(100, 150, 120, 0.16);
+
+  --hero-veil-1: rgba(28, 23, 37, 0.82);
+  --hero-veil-2: rgba(28, 23, 37, 0.46);
+  --hero-veil-3: rgba(28, 23, 37, 0.98);
+  --hero-card: rgba(43, 34, 56, 0.74);
+  --hero-card-border: rgba(255, 255, 255, 0.1);
+}
