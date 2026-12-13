@@ -62,8 +62,8 @@ export const quotes: Record<Locale, Quote[]> = {
       source: 'Whole Earth Catalog / Steve Jobs',
     },
     {
-      lines: ['Our life is frittered away', 'by detail.', 'Simplify, simplify.'],
-      source: 'Henry David Thoreau',
+      lines: ['Afoot and light-hearted', 'I take to the open road.'],
+      source: 'Walt Whitman',
     },
   ],
 }
