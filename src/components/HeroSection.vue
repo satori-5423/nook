@@ -78,7 +78,8 @@ const heroSocials: SocialLink[] = [
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 100svh;
+  min-height: 100vh;
+  min-height: 100dvh;
   padding: calc(var(--header-height) + 20px) 0 32px;
   overflow: hidden;
 }
