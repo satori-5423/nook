@@ -78,14 +78,15 @@ const heroSocials: SocialLink[] = [
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 100vh;
-  min-height: 100dvh;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
   padding: calc(var(--header-height) + 20px) 0 32px;
   overflow: hidden;
 }
 
 .hero-image {
-  position: absolute;
+  position: fixed;
   inset: 0;
   background-position: center 38%;
   background-size: cover;
@@ -94,7 +95,7 @@ const heroSocials: SocialLink[] = [
 }
 
 .hero-veil {
-  position: absolute;
+  position: fixed;
   inset: 0;
   background: linear-gradient(
     180deg,
@@ -325,6 +326,19 @@ const heroSocials: SocialLink[] = [
   .hero-socials svg {
     width: 19px;
     height: 19px;
+  }
+}
+
+@media (max-height: 700px) {
+  .hero {
+    align-items: flex-start;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .hero-card {
+    margin-block: auto;
   }
 }
 </style>

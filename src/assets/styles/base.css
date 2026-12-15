@@ -7,16 +7,21 @@
 }
 
 html {
-  scroll-behavior: smooth;
-  scroll-padding-top: var(--header-height);
-  overflow-x: hidden;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
 }
 
 body {
+  position: fixed;
+  inset: 0;
   margin: 0;
+  width: 100%;
+  height: 100%;
   min-width: 320px;
-  min-height: 100vh;
-  overflow-x: hidden;
+  overflow: hidden;
+  overscroll-behavior: none;
   background:
     radial-gradient(1100px 760px at 8% -8%, var(--glow-1), transparent 62%),
     radial-gradient(900px 680px at 96% 8%, var(--glow-2), transparent 58%),
@@ -35,13 +40,17 @@ body {
 
 #app {
   position: relative;
-  min-height: 100vh;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
   isolation: isolate;
 }
 
 main {
   position: relative;
   z-index: 1;
+  width: 100%;
+  height: 100%;
 }
 
 a {
@@ -118,10 +127,6 @@ ul {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
   *,
   *::before,
   *::after {
