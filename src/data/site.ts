@@ -8,7 +8,7 @@ export interface SocialLink {
 
 export const site = {
   name: 'satori-5423',
-  avatar: 'https://gravatar.com/avatar/5d3af8122477230baba50442968cfdfb?s=240',
+  avatar: '/avatar.png',
   github: 'https://github.com/satori-5423',
   email: 'me@satori-5423.com',
   socials: [
