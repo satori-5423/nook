@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#fbf7f4" />
+    <meta name="description" content="枯葉蝶的小窝 — satori-5423 的个人主页。" />
+    <meta property="og:title" content="枯葉蝶的小窝 — satori-5423" />
+    <meta property="og:description" content="satori-5423 的个人小窝。" />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Quicksand:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>枯葉蝶的小窝 — satori-5423</title>
+    <script>
+      ;(() => {
+        try {
+          const preference = localStorage.getItem('satori-theme')
+          const dark =
+            preference === 'dark' ||
+            (preference !== 'light' &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches)
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+          document.documentElement.style.colorScheme = dark ? 'dark' : 'light'
+        } catch {
+          document.documentElement.dataset.theme = 'light'
+        }
+      })()
+    </script>
+    <script type="module" crossorigin src="/assets/index-Dk7E3WUz.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BwQ_leMR.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
