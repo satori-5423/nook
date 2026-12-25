@@ -8,9 +8,9 @@ export interface SocialLink {
 
 export const site = {
   name: 'satori-5423',
-  avatar: 'https://github.com/satori-5423.png?size=240',
+  avatar: 'https://gravatar.com/avatar/5d3af8122477230baba50442968cfdfb?s=240',
   github: 'https://github.com/satori-5423',
-  email: 'suxue2746841150@gmail.com',
+  email: 'me@satori-5423.com',
   socials: [
     {
       icon: 'telegram',
@@ -30,7 +30,7 @@ export const site = {
     {
       icon: 'mail',
       label: 'Email',
-      href: 'mailto:suxue2746841150@gmail.com',
+      href: 'mailto:me@satori-5423.com',
     },
   ] satisfies SocialLink[],
 }
